@@ -172,5 +172,6 @@ pogu_ramis_2.pack(pady=4)                                 # Novieto 2. pogu rām
 tk.Button(pogu_ramis_2, text="🎲 Ko skatīties / spēlēt?", command=ieteikt_sovacaram, bg="#6c5ce7", fg="white", font=("Arial", 10, "bold"), width=23, bd=0, pady=5).grid(row=0, column=0, padx=5) # Violeta poga ieteikumam
 tk.Button(pogu_ramis_2, text="📊 Statistika", command=paradit_statistiku, bg="#0984e3", fg="white", font=("Arial", 10, "bold"), width=16, bd=0, pady=5).grid(row=0, column=1, padx=5)            # Zila poga statistikai
 
+logs.bind("<Return>", lambda event: pievienot_ierakstu()) # Ļauj pievienot ierakstu ar Enter taustiņu
 atjaunot_sarakstu()                                       # Izsauc funkciju vienu reizi sākumā, lai parādītos 5 sākuma ieraksti
 logs.mainloop()                                           # Palaiž galveno ciklu, kas tur logu atvērtu un gaida klikšķus
