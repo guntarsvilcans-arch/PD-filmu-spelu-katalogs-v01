@@ -37,7 +37,11 @@ def pievienot_ierakstu():                                 # Definē funkciju, ko
     if nosaukums == "":                                   # Pārbauda, vai nosaukuma lauks nav atstāts tukšs
         messagebox.showerror("Kļūda", "Nosaukums nedrīkst būt tukšs!") # Parāda kļūdas lodziņu, ja nav nosaukuma
         return                                            # Pārtrauc funkciju, lai nepievienotu tukšu ierakstu
-
+    for ieraksts in katalogs:
+        if ieraksts["nosaukums"].lower() == nosaukums.lower():
+            messagebox.showwarning("Uzmanību", "Šāds ieraksts jau ir katalogā!")
+            return
+    
     if zanrs == "":                                       # Pārbauda, vai žanra lauks ir atstāts tukšs
         zanrs = "Nav norādīts"                            # Ja ir tukšs, ieliek noklusējuma tekstu
 
